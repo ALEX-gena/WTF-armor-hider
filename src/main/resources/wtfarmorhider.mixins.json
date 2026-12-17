@@ -1,0 +1,11 @@
+{
+	"required": true,
+	"package": "dev.stamp.armorhider.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"HumanoidArmorLayerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
