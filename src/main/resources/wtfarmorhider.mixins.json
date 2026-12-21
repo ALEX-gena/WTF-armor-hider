@@ -3,7 +3,7 @@
 	"package": "dev.stamp.armorhider.mixin",
 	"compatibilityLevel": "JAVA_25",
 	"client": [
-		"HumanoidArmorLayerMixin"
+		"AvatarRendererMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
