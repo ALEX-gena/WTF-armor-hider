@@ -1,0 +1,18 @@
+{
+	"key.category.wtfarmorhider.main": "WTF Armor Hider",
+	"key.wtfarmorhider.toggle": "防具の非表示を切り替え",
+	"key.wtfarmorhider.settings": "設定画面を開く",
+	"wtfarmorhider.title": "WTF Armor Hider",
+	"wtfarmorhider.enabled": "防具を隠す",
+	"wtfarmorhider.hidden": "非表示",
+	"wtfarmorhider.shown": "表示",
+	"wtfarmorhider.slot.head": "ヘルメット",
+	"wtfarmorhider.slot.chest": "チェストプレート",
+	"wtfarmorhider.slot.legs": "レギンス",
+	"wtfarmorhider.slot.feet": "ブーツ",
+	"wtfarmorhider.combat": "対人戦中は表示",
+	"wtfarmorhider.combat_time": "表示する時間",
+	"wtfarmorhider.seconds": "%s秒",
+	"wtfarmorhider.view.skin": "スキン",
+	"wtfarmorhider.view.full": "全体"
+}

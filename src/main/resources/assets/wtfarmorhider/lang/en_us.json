@@ -1,0 +1,18 @@
+{
+	"key.category.wtfarmorhider.main": "WTF Armor Hider",
+	"key.wtfarmorhider.toggle": "Toggle Armor Hiding",
+	"key.wtfarmorhider.settings": "Open Settings",
+	"wtfarmorhider.title": "WTF Armor Hider",
+	"wtfarmorhider.enabled": "Hide Armor",
+	"wtfarmorhider.hidden": "Hidden",
+	"wtfarmorhider.shown": "Shown",
+	"wtfarmorhider.slot.head": "Helmet",
+	"wtfarmorhider.slot.chest": "Chestplate",
+	"wtfarmorhider.slot.legs": "Leggings",
+	"wtfarmorhider.slot.feet": "Boots",
+	"wtfarmorhider.combat": "Show in PvP",
+	"wtfarmorhider.combat_time": "PvP Show Time",
+	"wtfarmorhider.seconds": "%s s",
+	"wtfarmorhider.view.skin": "Skin",
+	"wtfarmorhider.view.full": "Full"
+}
