@@ -6,7 +6,9 @@
 		"AvatarRendererMixin",
 		"ClientLanguageMixin",
 		"ClientPacketListenerMixin",
-		"MultiPlayerGameModeMixin"
+		"MinecraftMixin",
+		"MultiPlayerGameModeMixin",
+		"OptionsMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
