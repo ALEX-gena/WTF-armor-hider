@@ -3,7 +3,7 @@
 	"id": "wtfarmorhider",
 	"version": "${version}",
 	"name": "WTF Armor Hider",
-	"description": "Hides your own armor on your side. Other players' armor still renders.",
+	"description": "Hides your own armor on your side, piece by piece. Other players' armor still renders.",
 	"authors": [
 		"ALEX-gena"
 	],

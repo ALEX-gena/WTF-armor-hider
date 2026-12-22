@@ -1,5 +1,6 @@
 package dev.stamp.armorhider.mixin;
 
+import dev.stamp.armorhider.ArmorHider;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.entity.layers.HumanoidArmorLayer;
 import net.minecraft.client.renderer.entity.player.AvatarRenderer;
@@ -33,7 +34,7 @@ public class AvatarRendererMixin {
 
 	private static ItemStack strip(ItemStack stack, EquipmentSlot slot) {
 		// Elytra share the chest slot; WingsLayer still needs them.
-		if (stack.has(DataComponents.GLIDER) || !HumanoidArmorLayer.shouldRender(stack, slot)) {
+		if (!ArmorHider.hides(slot) || stack.has(DataComponents.GLIDER) || !HumanoidArmorLayer.shouldRender(stack, slot)) {
 			return stack;
 		}
 		return ItemStack.EMPTY;
